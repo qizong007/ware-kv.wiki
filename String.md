@@ -1,6 +1,3 @@
-Here, we still take `curl` as a tool for example.
-
-# Intro
 String, just like what you think, what you've used in many programming language, or other database. Without doubt!!!
 
 # Set
