@@ -13,9 +13,9 @@ curl -X POST http://localhost:7777/str -H 'Content-Type: application/json' -d '{
 And then, luckily, you'll see:
 ```json
 {
-    "code":0,
-    "cost_time":"329.208µs",
-    "msg":"success"
+    "code": 0,
+    "cost_time": "329.208µs",
+    "msg": "success"
 }
 ```
 
@@ -27,10 +27,10 @@ curl http://localhost:7777/name
 Then you'll get:
 ```json
 {
-    "code":0,
-    "cost_time":"8.25µs",
-    "msg":"success",
-    "result":"ware"
+    "code": 0,
+    "cost_time": "8.25µs",
+    "msg": "success",
+    "result": "ware"
 }
 ```
 Not only `string`, we read All Types of data by `/:key`.
@@ -43,9 +43,9 @@ curl -X DELETE http://localhost:7777/name
 Then you'll get:
 ```json
 {
-    "code":0,
-    "cost_time":"50.333µs",
-    "msg":"success"
+    "code": 0,
+    "cost_time": "50.333µs",
+    "msg": "success"
 }
 ```
 After we delete the `name`, we can just try to GET again:
@@ -55,9 +55,9 @@ curl http://localhost:7777/name
 For sure, we'll get:
 ```json
 {
-    "code":20000,
-    "cost_time":"72.209µs",
-    "msg":"key is not existed!"
+    "code": 20000,
+    "cost_time": "72.209µs",
+    "msg": "key is not existed!"
 }
 ```
 without doubt for removing it away.
