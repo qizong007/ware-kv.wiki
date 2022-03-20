@@ -7,32 +7,23 @@ Here, we take `curl` as an example.
 
 ## set
 We use `curl` to make a POST request. Don't forget to use `application/json` as content type.
-### code
 ```bash
 curl -X POST http://localhost:7777/str -H 'Content-Type: application/json' -d '{"k":"name","v":"ware"}'
 ```
-### parameter explanation
-- `k`: kv's **key**
-- `v`: kv's **value**
-- `/str`: use `string` as a data structure
-### return
-Luckily, you'll see:
+And then, luckily, you'll see:
 ```bash
 {"code":0,"cost_time":"329.208µs","msg":"success"}
 ```
-which means `success`. ✅
 
 ## get
 If we just read the data, GET is ok.
-### code
 ```bash
 curl http://localhost:7777/name
 ```
-### parameter explanation
-`name` is the key you've just added.
-### return
-Luckily, you'll see:
+Then you'll get:
 ```bash
 {"code":0,"cost_time":"8.25µs","msg":"success","result":"ware"}
 ```
-which means you get the `name` back.
+
+# More Usage
+(TODO!!!)
