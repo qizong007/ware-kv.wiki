@@ -6,7 +6,7 @@ As you know, ware-kv is based on HTTP, so you can just use your terminal tool `c
 Here, we take `curl` as an example.
 
 ## Set
-We use `curl` to make a POST request. Don't forget to use `application/json` as content type.
+We use `curl` to make a POST request. Don't forget to use `application/json` as content type. (PUT here is also ok)
 ```bash
 curl -X POST http://localhost:7777/str -H 'Content-Type: application/json' -d '{"k":"name","v":"ware"}'
 ```
