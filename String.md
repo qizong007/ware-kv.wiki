@@ -5,7 +5,6 @@ There is nothing different with [Quick Start](https://github.com/qizong007/ware-
 
 # Get
 There is nothing different with [Quick Start](https://github.com/qizong007/ware-kv/wiki#get).
-```
 
 # Get String's Length
 We can get the value's length by `/str/:key/len`, as a return, we'll get:
