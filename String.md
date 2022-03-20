@@ -1,7 +1,7 @@
 String, just like what you think, what you've used in many programming language, or other database. Without doubt!!!
 
 # Set
-I think you've learned from [Quick Start](https://github.com/qizong007/ware-kv/wiki) how to `set` a string, so here, we make it more complicated.
+I think you've learned from [Quick Start](https://github.com/qizong007/ware-kv/wiki#set) how to `set` a string, so here, we make it more complicated.
 ```bash
 curl -X POST http://localhost:7777/str -H 'Content-Type: application/json' -d '{"k":"name","v":"ware","expire_time":10}'
 ```
@@ -9,7 +9,7 @@ It means that, this kv pair will expire after 10 seconds.
 (PUT here is also OK)
 
 # Get
-There is nothing different with [Quick Start](https://github.com/qizong007/ware-kv/wiki). (Assume that you follow this wiki)
+There is nothing different with [Quick Start](https://github.com/qizong007/ware-kv/wiki#get). (Assume that you follow this wiki)
 In 10 seconds, you'll get:
 ```json
 {
