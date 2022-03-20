@@ -31,7 +31,7 @@ But after 10 seconds, you could only get:
 
 # Get String's Length
 We can get the value's length by `/str/:key/len`, as a return, we'll get:
-```bash
+```json
 {
     "code":0,
     "cost_time":"5.791µs",
