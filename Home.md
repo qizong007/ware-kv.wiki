@@ -67,5 +67,6 @@ Not only `string`, we delete All Types of data by `/:key`.
 # More Usage
 - [String](https://github.com/qizong007/ware-kv/wiki/String)
 - [Object](https://github.com/qizong007/ware-kv/wiki/Object)
+- [Expiration](https://github.com/qizong007/ware-kv/wiki/Expiration)
 
 (Others on the way...)
