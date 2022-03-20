@@ -13,17 +13,17 @@ There is nothing different with [Quick Start](https://github.com/qizong007/ware-
 In 10 seconds, you'll get:
 ```json
 {
-    "code":0,
-    "cost_time":"124.208µs",
-    "msg":"success"
+    "code": 0,
+    "cost_time": "124.208µs",
+    "msg": "success"
 }
 ```
 But after 10 seconds, you could only get:
 ```json
 {
-    "code":20000,
-    "cost_time":"71.542µs",
-    "msg":"key is not existed!"
+    "code": 20000,
+    "cost_time": "71.542µs",
+    "msg": "key is not existed!"
 }
 ```
 
@@ -31,10 +31,10 @@ But after 10 seconds, you could only get:
 We can get the value's length by `/str/:key/len`, as a return, we'll get:
 ```json
 {
-    "code":0,
-    "cost_time":"5.791µs",
-    "msg":"success",
-    "result":4
+    "code": 0,
+    "cost_time": "5.791µs",
+    "msg": "success",
+    "result": 4
 }
 ```
 
