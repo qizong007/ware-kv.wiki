@@ -67,8 +67,27 @@ without doubt for removing it away.
 Not only `string`, we delete All Types of data by `/:key`.
 
 # More Usage
+## Basic *Wares*
 - [String](https://github.com/qizong007/ware-kv/wiki/String)
+- List
+- ZList
 - [Object](https://github.com/qizong007/ware-kv/wiki/Object)
-- [Expiration](https://github.com/qizong007/ware-kv/wiki/Expiration)
+- Set
+- Bitmap
 
-(Others on the way...)
+## Special *Wares*
+- Counter
+- Bloom Filter
+- Distributed Lock
+- ~~Message Queue~~
+- ~~Cache~~
+
+## Others
+
+- [Expiration](https://github.com/qizong007/ware-kv/wiki/Expiration)
+- Tracker (Logic Log like `WAL`)
+- ~~Camera (Physics Log)~~
+- Subscribe
+- ~~Support *cache eviction*.~~
+- ~~Support *double-write consistency* plan for MySQL.~~ 
+
