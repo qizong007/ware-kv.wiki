@@ -1,4 +1,4 @@
-Object, aka `dict`, aka `map`。 Actually, a `map[string]object`.
+Object, aka `dict`, aka `map`. Actually, a `map[string]object`.
 
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
