@@ -36,6 +36,6 @@ Then you'll get:
 Not only `string`, we read all types of data by `/:key`.
 
 # More Usage
-- String
+- [String](https://github.com/qizong007/ware-kv/wiki/String)
 
 (Others on the way...)
