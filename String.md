@@ -9,6 +9,7 @@ I think you've learned from [Quick Start](https://github.com/qizong007/ware-kv/w
 curl -X POST http://localhost:7777/str -H 'Content-Type: application/json' -d '{"k":"name","v":"ware","expire_time":10}'
 ```
 It means that, this kv pair will expire after 10 seconds. 
+(PUT here is also OK)
 
 # Get
 There is nothing different with [Quick Start](https://github.com/qizong007/ware-kv/wiki). (Assume that you follow this wiki)
