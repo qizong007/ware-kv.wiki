@@ -38,7 +38,7 @@ The same as [Quick Start](https://github.com/qizong007/ware-kv/wiki#get).
 # Get Object's Field by Key
 We can get the value's field by `/object/:key/:field`. 
 
-For example, we make a GET request with path `http://localhost:7777/object/cool_guy/addresses`.
+For example, we make a `GET` request with path `http://localhost:7777/object/cool_guy/addresses`.
 
 As a return, we'll get:
 ```json
@@ -62,7 +62,7 @@ As a return, we'll get:
 # Set Object's Field by Key
 Of course, we can set the value's field by `/object/:key/:field` too. 
 
-For example, we should make a POST request with path `http://localhost:7777/object/cool_guy/age`. 
+For example, we should make a `POST` request with path `http://localhost:7777/object/cool_guy/age`. 
 
 And we set the request body as below:
 ```json
