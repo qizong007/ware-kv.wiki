@@ -1,7 +1,5 @@
 Bitmap, we use it when we want to record somthing only have two status and are sensitive to memory. More information please check [this](https://en.wikipedia.org/wiki/Bitmap).
 
-> Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
-
 # Set
 Like other types, we set by `/bitmap` in `PUT/POST`. And we don't need request body though. You can just set a bit in bitmap. And we don't need to **create** bitmap, just request is OK. The path is `/bitmap/:key/:index`.
 
