@@ -127,7 +127,7 @@ We can also add a `list`, not only one element:
 }
 ```
 
-# Remove Element
+# Remove
 We can also remove an element from a set by `/zlist/:key`. The evidence is the `score`.
 
 For example, we should make a `DELETE` request with path `http://localhost:7777/zlist/scores`. 
