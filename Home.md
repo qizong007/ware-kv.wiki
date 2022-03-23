@@ -73,7 +73,7 @@ Not only `string`, we delete All Types of data by `/:key`.
 - [ZList](https://github.com/qizong007/ware-kv/wiki/ZList)
 - [Object](https://github.com/qizong007/ware-kv/wiki/Object)
 - [Set](https://github.com/qizong007/ware-kv/wiki/Set)
-- Bitmap
+- [Bitmap](https://github.com/qizong007/ware-kv/wiki/Bitmap)
 
 ## Special *Wares*
 - Counter
