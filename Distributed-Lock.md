@@ -37,7 +37,16 @@ Then, we will get:
     "result": "c8th8b86qe7ktqslhoeg"
 }
 ```
-You should record the result! It's a `GUID` for unlock the lock. It says that '*it is better for the doer to undo what he has done*'.
+You should record the result! It's a `GUID` for unlock the lock. It says that '*It is better for the doer to undo what he has done*'.
+
+At this time, if we use same request to race for the lock, we will get:
+```json
+{
+    "code": 90001,
+    "cost_time": "10.001643542s",
+    "msg": "lock race failed"
+}
+```
 
 # Unlock
 We set the lock by `/unlock/:key`.
