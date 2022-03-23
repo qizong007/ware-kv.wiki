@@ -14,7 +14,7 @@ On the contrary, we clear the bit in `DELETE`. The path is also `/bitmap/:key/:i
 # Get Length of Bitmap
 We can get the bitmap's length, or size, by `/bitmap/:key/len`.
 
-For example, we make a GET request with path `http://localhost:7777/bitmap/bm/len`.
+For example, we make a `GET` request with path `http://localhost:7777/bitmap/bm/len`.
 
 As a return, we'll get:
 ```json
@@ -29,7 +29,7 @@ As a return, we'll get:
 # Get Bit Count (Scale)
 We can get a bitmap's bit count, or we say, total, by `/bitmap/:key/between/:left/:right`. (left-close-right-open)
 
-For example, we make a GET request with path `http://localhost:7777/bitmap/bm/between/0/64` which means count bit in `[0,64)`.
+For example, we make a `GET` request with path `http://localhost:7777/bitmap/bm/between/0/64` which means count bit in `[0,64)`.
 
 As a return, we'll get:
 ```json
