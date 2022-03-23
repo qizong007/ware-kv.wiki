@@ -78,7 +78,7 @@ Not only `string`, we delete All Types of data by `/:key`.
 ## Special *Wares*
 - [Counter](https://github.com/qizong007/ware-kv/wiki/Counter)
 - Bloom Filter
-- Distributed Lock
+- [Distributed Lock](https://github.com/qizong007/ware-kv/wiki/Distributed-Lock)
 - ~~Message Queue~~
 - ~~Cache~~
 
