@@ -18,7 +18,7 @@ The same as [Quick Start](https://github.com/qizong007/ware-kv/wiki#get). We get
 # Lock
 We set the lock by `/lock/:key`.
 
-For example, we lock in `POST` by `http://localhost:7777/lock/lk`. The request body is:
+For example, we lock in `POST/PUT` by `http://localhost:7777/lock/lk`. The request body is:
 ```json
 {
     "t": 15,
