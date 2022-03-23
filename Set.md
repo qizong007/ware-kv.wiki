@@ -102,6 +102,10 @@ Then, we can get:
 }
 ```
 
+# Union Set
+We can also get the Union Set by `/set/union/:set1/:set2`.
 
+# Diff Set
+We can also get the Diff Set by `/set/diff/:set1/:set2`.
 
 
