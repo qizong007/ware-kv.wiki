@@ -76,7 +76,7 @@ Not only `string`, we delete All Types of data by `/:key`.
 - [Bitmap](https://github.com/qizong007/ware-kv/wiki/Bitmap)
 
 ## Special *Wares*
-- Counter
+- [Counter](https://github.com/qizong007/ware-kv/wiki/Counter)
 - Bloom Filter
 - Distributed Lock
 - ~~Message Queue~~
