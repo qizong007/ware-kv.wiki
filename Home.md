@@ -69,10 +69,10 @@ Not only `string`, we delete All Types of data by `/:key`.
 # More Usage
 ## Basic *Wares*
 - [String](https://github.com/qizong007/ware-kv/wiki/String)
-- List
+- [List](https://github.com/qizong007/ware-kv/wiki/List)
 - ZList
 - [Object](https://github.com/qizong007/ware-kv/wiki/Object)
-- Set
+- [Set](https://github.com/qizong007/ware-kv/wiki/Set)
 - Bitmap
 
 ## Special *Wares*
