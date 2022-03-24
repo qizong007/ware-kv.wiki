@@ -1,4 +1,4 @@
-List, there's no ambiguity. A list is just a list, can store many types of elements. Just add into it.
+List, there's no ambiguity. A list is just a list, can store many types of elements. You can even take it as a queue, stack, dequeue, or ohter something else.
 
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
@@ -137,5 +137,55 @@ And we can also remove by position (the `index` of the `list`) like:
 ```json
 {
     "pos": 1
+}
+```
+
+# RPush
+RPush means push the element to the right side. We use it by `/list/:key/rpush`.
+
+For example, we should make a `POST` request with path `http://localhost:7777/list/elements/rpush`. 
+
+And we set the request body as below:
+```json
+{
+    "e": "new_element"
+}
+```
+
+# LPush
+LPush means push the element to the left side. We use it by `/list/:key/lpush`.
+
+For example, we should make a `POST` request with path `http://localhost:7777/list/elements/lpush`. 
+
+And we set the request body as below:
+```json
+{
+    "e": "new_element"
+}
+```
+
+# RPop
+RPop means pop the right element(the last one). We use it by `/list/:key/rpop`.
+
+For example, we should make a `DELETE` request with path `http://localhost:7777/list/elements/rpop`, with no request body, but we'll get return: 
+```json
+{
+    "code": 0,
+    "cost_time": "49.791µs",
+    "msg": "success",
+    "result": "new_element"
+}
+```
+
+# LPop
+LPop means pop the left element(the first one). We use it by `/list/:key/lpop`.
+
+For example, we should make a `DELETE` request with path `http://localhost:7777/list/elements/lpop`, with no request body, but we'll get return: 
+```json
+{
+    "code": 0,
+    "cost_time": "49.791µs",
+    "msg": "success",
+    "result": "new_element"
 }
 ```
