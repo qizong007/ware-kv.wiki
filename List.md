@@ -132,15 +132,14 @@ We remove elements by value as below:
     }
 }
 ```
-
 And we can also remove by position (the `index` of the `list`) like:
 ```json
 {
     "pos": 1
 }
 ```
-
-# RPush
+# Push
+## RPush
 RPush means push the element to the right side. We use it by `/list/:key/rpush`.
 
 For example, we should make a `POST` request with path `http://localhost:7777/list/elements/rpush`. 
@@ -152,7 +151,7 @@ And we set the request body as below:
 }
 ```
 
-# LPush
+## LPush
 LPush means push the element to the left side. We use it by `/list/:key/lpush`.
 
 For example, we should make a `POST` request with path `http://localhost:7777/list/elements/lpush`. 
@@ -163,8 +162,8 @@ And we set the request body as below:
     "e": "new_element"
 }
 ```
-
-# RPop
+# Pop
+## RPop
 RPop means pop the right element(the last one). We use it by `/list/:key/rpop`.
 
 For example, we should make a `DELETE` request with path `http://localhost:7777/list/elements/rpop`, with no request body, but we'll get return: 
@@ -177,7 +176,7 @@ For example, we should make a `DELETE` request with path `http://localhost:7777/
 }
 ```
 
-# LPop
+## LPop
 LPop means pop the left element(the first one). We use it by `/list/:key/lpop`.
 
 For example, we should make a `DELETE` request with path `http://localhost:7777/list/elements/lpop`, with no request body, but we'll get return: 
