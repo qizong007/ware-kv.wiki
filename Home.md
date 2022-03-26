@@ -80,7 +80,6 @@ Not only `string`, we delete All Types of data by `/:key`.
 - [Bloom Filter](https://github.com/qizong007/ware-kv/wiki/Bloom-Filter)
 - [Distributed Lock](https://github.com/qizong007/ware-kv/wiki/Distributed-Lock)
 - ~~Message Queue~~
-- ~~Cache~~
 
 ## Others
 
@@ -88,6 +87,6 @@ Not only `string`, we delete All Types of data by `/:key`.
 - Tracker (Logic Log like `WAL`)
 - ~~Camera (Physics Log)~~
 - Subscribe
-- ~~Support *cache eviction*.~~
+- ~~Support *cache eviction*, just change the based `KVTable`.~~
 - ~~Support *double-write consistency* plan for MySQL.~~ 
 
