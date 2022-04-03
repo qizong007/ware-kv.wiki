@@ -87,6 +87,6 @@ Not only `string`, we delete All Types of data by `/:key`.
 - Tracker (Logic Log, like `WAL`)
 - Camera (Physics Log, like `SnapShot`)
 - Subscribe
-- ~~Support *cache eviction*, just change the based `KVTable`.~~
+- Support *cache eviction*, just change the based `KVTable`.
 - ~~Support *double-write consistency* plan for MySQL.~~ 
 
