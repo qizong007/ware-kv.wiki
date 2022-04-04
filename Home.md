@@ -87,4 +87,7 @@ Not only `string`, we delete All Types of data by `/:key`.
 - Camera (Physics Log, like `SnapShot`)
 - Subscribe
 - Support *cache eviction*, just change the based `KVTable`.
+  - LRU
+  - LFU
+
 
