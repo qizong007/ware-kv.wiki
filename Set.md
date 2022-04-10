@@ -3,7 +3,7 @@ Set, can store many types of elements, which are **different**!
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
 # Set
-Like other types, we set by `/set` in `PUT/POST`. The important thing is in request body.
+Like other types, we set by `/set` in `PUT`. The important thing is in request body.
 ```json
 {
     "k": "trash",
