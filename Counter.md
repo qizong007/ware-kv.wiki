@@ -3,7 +3,7 @@ Counter, yes, just a counter. But it's **thread-safe**! Just use it! For example
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
 # Set
-Like other types, we set by `/counter` in `PUT/POST`. The important thing is in request body.
+Like other types, we set by `/counter` in `PUT`. The important thing is in request body.
 ```json
 {
     "k": "c",
