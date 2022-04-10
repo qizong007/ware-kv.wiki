@@ -4,7 +4,7 @@ Bloom Filter, a type of filter. We use it to check if an element is in the set w
 # Set
 We have two ways to set a bloom filter.
 ## Set Specific
-Like other types, we set by `/bloom` in `PUT/POST`. We need some specific params to initialize the filter.
+Like other types, we set by `/bloom` in `PUT`. We need some specific params to initialize the filter.
 ```json
 {
     "k": "filter",
@@ -16,7 +16,7 @@ Like other types, we set by `/bloom` in `PUT/POST`. We need some specific params
 ```
 `m` means the filter's inner bitmap's capacity, `k` means the hash times.
 ## Set Fuzzy
-If you don't know how much should we set the `m` and `k`, don't worry! Just set by `/bloom/fool` in `PUT/POST`. We don't need specific params to initialize the filter, instead, just pass your expectation.
+If you don't know how much should we set the `m` and `k`, don't worry! Just set by `/bloom/fool` in `PUT`. We don't need specific params to initialize the filter, instead, just pass your expectation.
 ```json
 {
     "k": "fool",
