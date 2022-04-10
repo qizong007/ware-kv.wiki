@@ -3,7 +3,7 @@ List, there's no ambiguity. A list is just a list, can store many types of eleme
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
 # Set
-Like other types, we set by `/list` in `PUT/POST`. The important thing is in request body.
+Like other types, we set by `/list` in `PUT`. The important thing is in request body.
 ```json
 {
     "k": "elements",
@@ -166,7 +166,7 @@ And we set the request body as below:
 ## RPop
 RPop means pop the right element(the last one). We use it by `/list/:key/rpop`.
 
-For example, we should make a `DELETE` request with path `http://localhost:7777/list/elements/rpop`, with no request body, but we'll get return: 
+For example, we should make a `POST` request with path `http://localhost:7777/list/elements/rpop`, with no request body, but we'll get return: 
 ```json
 {
     "code": 0,
@@ -179,7 +179,7 @@ For example, we should make a `DELETE` request with path `http://localhost:7777/
 ## LPop
 LPop means pop the left element(the first one). We use it by `/list/:key/lpop`.
 
-For example, we should make a `DELETE` request with path `http://localhost:7777/list/elements/lpop`, with no request body, but we'll get return: 
+For example, we should make a `POST` request with path `http://localhost:7777/list/elements/lpop`, with no request body, but we'll get return: 
 ```json
 {
     "code": 0,
