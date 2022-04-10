@@ -3,7 +3,7 @@ ZList, what does it mean? Like redis's ZSet, it means `sorted-list`.
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
 # Set
-Like other types, we set by `/zlist` in `PUT/POST`. The important thing is in request body.
+Like other types, we set by `/zlist` in `PUT`. The important thing is in request body.
 ```json
 {
     "k": "scores",
