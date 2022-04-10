@@ -3,7 +3,7 @@ Object, aka `dict`, aka `map`. Actually, a `map[string]object`.
 > Tips: Because this data structure is somehow complicated, I'll use `postman` as a tool for example here.
 
 # Set
-Like other types, we set by `/object` in `PUT/POST`. The important thing is in request body.
+Like other types, we set by `/object` in `PUT`. The important thing is in request body.
 ```json
 {
     "k": "cool_guy",
